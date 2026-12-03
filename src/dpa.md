@@ -1,9 +1,5 @@
 # Data Processing Addendum
 
-> This is a plain-language draft reflecting the move to an on-prem-only
-> product. It has not been reviewed by counsel — treat it as a starting
-> point until it has been.
-
 This Data Processing Addendum ("DPA") supplements the XHR Software Inc.
 License Agreement and [Privacy Policy](/privacy) (together, the
 "Agreement") and is incorporated by reference. It is between XHR Software

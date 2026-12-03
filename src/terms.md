@@ -1,16 +1,12 @@
 # Terms and Conditions of XHR Software Inc
 
-> This is a plain-language draft reflecting the move to an on-prem-only
-> product. It has not been reviewed by counsel — treat it as a starting
-> point until it has been, particularly before relying on it as a binding
-> agreement with customers.
-
 These Terms and Conditions ("Terms") govern your access to and use of XHR
-Software Inc's licensed on-prem software (the "Software"). Please read these
-Terms carefully. Where you have a separate licensing agreement with
-XHR Software Inc (e.g. an order form and agreement signed via Common Paper),
-that agreement controls to the extent it conflicts with
-these Terms.
+Software Inc's licensed on-prem software (the "Software"), except to the
+extent you have a signed licensing agreement with XHR Software Inc — a
+Common Paper Cover Page and Standard Terms (see Section 13) — in which case
+that signed agreement controls to the extent it conflicts with these Terms.
+These Terms also govern the hosted evaluation services described in
+Section 6 and this website.
 
 ## 1. Acceptance of Terms
 
@@ -83,7 +79,9 @@ KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED
 WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
 NON-INFRINGEMENT. XHR Software Inc does not warrant that the Software will
 be uninterrupted, error-free, or effective against every anti-bot
-countermeasure, which may change without notice.
+countermeasure, which may change without notice, and commits to no
+timeframe for detecting, remediating, or patching changes in third-party
+anti-bot technologies.
 
 ## 8. Limitation of Liability
 
@@ -92,15 +90,18 @@ SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATING TO
 YOUR USE OF THE SOFTWARE, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY
 OTHER LEGAL THEORY, EVEN IF XHR SOFTWARE INC HAS BEEN ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGES. XHR SOFTWARE INC'S TOTAL LIABILITY ARISING OUT
-OF OR RELATING TO THE SOFTWARE WILL NOT EXCEED THE FEES YOU HAVE PAID TO XHR
-SOFTWARE INC FOR IT.
+OF OR RELATING TO THE SOFTWARE WILL NOT EXCEED ONE TIMES THE FEES YOU PAID
+OR PAYABLE TO XHR SOFTWARE INC FOR THE SOFTWARE IN THE 12 MONTHS
+IMMEDIATELY BEFORE THE EVENT GIVING RISE TO THE CLAIM.
 
 ## 9. Indemnification
 
 You agree to indemnify and hold XHR Software Inc harmless from claims,
 damages, liabilities, costs, and expenses (including attorneys' fees)
 arising from your use of the Software or your violation of these Terms —
-including from how you use the Software against third-party websites.
+including claims by or on behalf of a third-party website, service, or
+technology provider arising from what you use the Software against, and
+claims arising from use of the Software in violation of applicable law.
 
 ## 10. Termination
 
@@ -123,13 +124,60 @@ XHR Software Inc may modify these Terms by posting revised Terms on this
 site. Continued use of the Software after a revision constitutes acceptance
 of it.
 
-## 13. Deployment, Pricing & Payment
+## 13. Licensing, pricing & how we contract
 
 The Software is licensed for on-prem, self-hosted Docker deployment. For
-pricing, [contact us](mailto:hello@xhrdev.com). Fees, payment method (Common
-Paper billing or invoice paid by bank transfer), and payment terms are set
-out in your order form, as are other commercial terms such as support
-and service levels, confidentiality, and any export or compliance terms.
+pricing, [contact us](mailto:hello@xhrdev.com).
+
+### We contract on the Common Paper Software License Agreement
+
+Commercial licences are governed by the Common Paper Software License
+Agreement: the
+[Standard Terms, Version 1.1](https://commonpaper.com/standards/software-license-agreement/1.1),
+incorporated by reference, plus a signed Cover Page (Key Terms and Order
+Form). The Standard Terms are posted at that link and will not change under
+that version number.
+
+Each Cover Page sets the deal-specific parameters, which we agree with you
+per customer:
+
+- Fees, Payment Process, and Subscription Period
+- Permitted Uses and License Limits (which solvers, whose use)
+- Warranty Period
+- General Cap Amount (the limitation of liability)
+- Covered Claims (each side's indemnity obligations)
+- Governing Law and Chosen Courts
+- Deletion Procedure
+
+### Standing Cover Page settings
+
+Unless your signed Cover Page says otherwise, XHR Software Inc applies
+these settings and modifications:
+
+1. **No availability or effectiveness commitment.** No uptime,
+   availability, or effectiveness commitment, and no committed timeframe
+   for detecting or patching changes in third-party anti-bot technologies.
+   Updates arrive as available; documentation describes supported challenge
+   types as of its date, not a continuing guarantee of effectiveness.
+2. **No warranty.** The Warranty Period is "None" — Sections 5.2–5.4 of
+   the Standard Terms do not apply.
+3. **A tight liability cap.** The General Cap Amount is one times the fees
+   paid or payable in the 12 months before the claim, with no Increased
+   Claims, Increased Cap Amount, or Unlimited Claims.
+4. **Customer responsibility for use.** Customer Covered Claims include
+   claims arising from use of the Software in violation of applicable law
+   or a third party's rights — including claims by target websites or
+   their technology providers arising from what the Software is used
+   against.
+5. **Audit rights.** The License Compliance Verification clause applies.
+6. **Evaluations on Pilot terms.** On-prem evaluations run with no
+   warranty, no indemnification, a nominal general cap, and immediate
+   termination rights for either party.
+
+If any of the above conflicts with your signed Cover Page, the signed Cover
+Page controls. Fees are billed through Common Paper's integrated billing or
+invoiced for payment by bank transfer, as set out in your Order Form, as
+are support and confidentiality terms, and any export or compliance terms.
 
 ## 14. Contact
 

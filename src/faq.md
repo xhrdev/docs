@@ -79,13 +79,13 @@ current API doesn't expose.
 xhr.dev ships updated images as challenge scripts change upstream. Because
 the licence is decoupled from the image, you can usually pull a new image
 tag without any licence changes; if a licence renewal is due separately,
-you'll hear from us ahead of expiry.
+renewal files are issued ahead of the expiry window.
 
 ### 12. Am I responsible for keeping it up to date?
 
 Yes for self-hosted deployments — you control when you pull a new image tag.
 xhr.dev publishes updated images as anti-bot vendors change their
-challenges; we'll flag it when a change means you should update sooner
+challenges; release notes flag when a change means you should update sooner
 rather than later.
 
 ### 13. Can it handle multiple bots / high concurrency?

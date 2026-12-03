@@ -7,10 +7,6 @@
 > service that processes your traffic, and this notice reflects that — it
 > covers only the limited business data we collect to sell and support the
 > software.
->
-> This is a plain-language summary drafted for the on-prem product change.
-> It has not been reviewed by counsel — treat it as a starting point, not a
-> final legal document, until it has been.
 
 This privacy notice for xhr.dev ("we," "us," or "our") describes how and why
 we collect, store, use, and/or process information when you:
