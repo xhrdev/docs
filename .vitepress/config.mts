@@ -63,7 +63,7 @@ export default defineConfig({
   // the same product in the same words.
   description:
     "Self-hosted anti-bot solvers that keep working after the vendor's next update.",
-  // DM Sans and JetBrains Mono are the two faces xhr.dev uses (it loads them
+  // DM Sans and JetBrains Mono are the two faces xhrdev uses (it loads them
   // through next/font); matching them is most of what makes the docs read as
   // the same product. They used to come from fonts.googleapis.com — a
   // render-blocking stylesheet on a third-party origin — and are now declared
@@ -110,7 +110,7 @@ export default defineConfig({
     // Mirrors the marketing site's footer, minus the links already in the nav.
     footer: {
       copyright:
-        '© 2026 XHR Software Inc. · <a href="https://xhrdev.com/">xhr.dev</a> · <a href="https://status.xhr.dev/">status</a> · <a href="mailto:hello@xhrdev.com">hello@xhrdev.com</a>',
+        '© 2026 XHR Software Inc. · <a href="https://xhrdev.com/">xhrdev</a> · <a href="https://status.xhrdev.com/">status</a> · <a href="mailto:hello@xhrdev.com">hello@xhrdev.com</a>',
       message:
         'Self-hosted anti-bot solvers. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>',
     },
@@ -118,7 +118,7 @@ export default defineConfig({
     logo: '/logo.svg',
 
     nav: [
-      { link: 'https://xhrdev.com/', text: 'xhr.dev' },
+      { link: 'https://xhrdev.com/', text: 'xhrdev' },
       { link: 'mailto:hello@xhrdev.com', text: 'Request a Licence' },
       {
         link: 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2uDlsqLG_VZLl3s3ri_-YIXD3xXi5WzY21o0dFuk6Gq4HhcXwJBxUz-1K6kMGxTEf4oIPny-nV',
@@ -217,7 +217,7 @@ export default defineConfig({
     ],
 
     // The logo is already the wordmark, so the text title beside it just
-    // renders "xhr.dev xhr". The marketing site's navbar shows the mark alone.
+    // renders "xhrdev xhr". The marketing site's navbar shows the mark alone.
     siteTitle: false,
 
     socialLinks: [
@@ -226,7 +226,7 @@ export default defineConfig({
     ],
   },
 
-  title: 'xhr',
+  title: 'xhrdev',
 
   // Per-page canonical link + Open Graph/Twitter meta. VitePress has no
   // built-in option for these -- transformHead is the documented escape
@@ -236,7 +236,7 @@ export default defineConfig({
     const url = `https://docs.xhrdev.com${canonicalPath(pageData.relativePath)}`;
     const description =
       pageData.description ||
-      "Self-hosted anti-bot solvers that keep working after the vendor's next update.";
+      'Self-hosted anti-bot solvers built to keep up when vendors update.';
 
     return [
       ['link', { href: url, rel: 'canonical' }],

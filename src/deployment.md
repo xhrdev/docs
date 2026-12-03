@@ -1,7 +1,7 @@
 # Deployment
 
-xhr.dev ships as a single Docker image. It runs entirely inside your
-infrastructure — there is no call back to xhr.dev at runtime, and no traffic,
+xhrdev ships as a single Docker image. It runs entirely inside your
+infrastructure — there is no call back to xhrdev at runtime, and no traffic,
 proxy credentials, or target-site data ever leaves your environment.
 
 > **Multi-platform.** The image supports both ARM64 (Apple Silicon, ARM
@@ -20,11 +20,11 @@ Onboarding gives you three things:
 3. **`licence.sig`** — a cryptographic signature over the licence.
 
 The container verifies the licence pair **locally, at startup** — there is no
-network call to an xhr.dev licence server, and the runtime is not permitted
+network call to an xhrdev licence server, and the runtime is not permitted
 to make one (see [Network posture](/on-prem#network-posture)). If the licence
 is missing, expired, or tampered with, the container exits immediately with
 `{"event":"launcher_failed"}` and a non-zero exit code. When your licence
-nears expiry, xhr.dev sends updated `licence.json` / `licence.sig` files —
+nears expiry, xhrdev sends updated `licence.json` / `licence.sig` files —
 no image rebuild or redeploy of anything but those two files is needed.
 
 Don't have a licence yet? [Contact us](mailto:hello@xhrdev.com) or
@@ -43,7 +43,7 @@ echo "$GITHUB_TOKEN" | docker login ghcr.io -u <your-github-username> --password
 docker pull ghcr.io/xhrdev-<your-org>/xhrdev:latest
 ```
 
-Substitute the namespace xhr.dev gave you — it's `xhrdev-` followed by your
+Substitute the namespace xhrdev gave you — it's `xhrdev-` followed by your
 organisation name, and every example below uses
 `ghcr.io/xhrdev-<your-org>/xhrdev:latest` for it.
 
@@ -163,7 +163,7 @@ container.
 
 ## Renewing a licence
 
-Licences have an expiry window. Before it lapses, xhr.dev sends you a new
+Licences have an expiry window. Before it lapses, xhrdev sends you a new
 `licence.json` / `licence.sig` pair. Replace the files in your mounted
 `./licence` directory (or update the `LICENCE_JSON_CONTENT` /
 `LICENCE_SIG_BASE64` secret values) and restart the container — no image
@@ -180,7 +180,7 @@ What that means for running it:
 
 - **The check is local and offline.** Startup verifies the signature over
   your licence and its `issued_at` / `expires_at` window without contacting
-  xhr.dev — there is no licence server, and the runtime isn't permitted to
+  xhrdev — there is no licence server, and the runtime isn't permitted to
   reach one (see [Network posture](/on-prem#network-posture)).
 - **It fails closed.** A missing, expired, or tampered licence exits
   immediately with `{"event":"launcher_failed"}` and a non-zero code, rather
@@ -195,7 +195,7 @@ See [Security](/security) for the trust model.
 ### Hardening licence-expiry checks on ECS
 
 Licence expiry checks trust your container's clock by default. On AWS/ECS
-deployments, xhr.dev recommends pinning that check to ECS task metadata
+deployments, xhrdev recommends pinning that check to ECS task metadata
 instead:
 
 ```bash

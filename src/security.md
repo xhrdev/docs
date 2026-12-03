@@ -1,13 +1,13 @@
 # Security
 
-xhr.dev is deployed entirely on **your** infrastructure. This page describes
+xhrdev is deployed entirely on **your** infrastructure. This page describes
 the trust model that follows from that, and how the container itself is
 protected.
 
-## Nothing is sent to xhr.dev
+## Nothing is sent to xhrdev
 
-xhr.dev runs as a Docker container inside your own network. The container
-never connects to xhr.dev at runtime:
+xhrdev runs as a Docker container inside your own network. The container
+never connects to xhrdev at runtime:
 
 - **Licence verification is offline.** Startup verifies the signature over
   your licence and validates the `issued_at` / `expires_at` window — a local
@@ -16,9 +16,9 @@ never connects to xhr.dev at runtime:
   phone home. It has no dependency on any third-party monitoring or
   analytics service.
 - **Logging is local only.** The container logs to stdout (whatever log
-  driver you attach). Nothing is shipped to xhr.dev.
+  driver you attach). Nothing is shipped to xhrdev.
 - **Proxies are yours.** Outbound proxy configuration (`proxy` /
-  `proxy_url`) is supplied per-request by you; xhr.dev never routes your
+  `proxy_url`) is supplied per-request by you; xhrdev never routes your
   traffic through infrastructure it controls.
 - **The one outbound path goes to your target, not to us.** DataDome and F5
   solves make no outbound request. An Akamai solve connects to the target
@@ -28,7 +28,7 @@ never connects to xhr.dev at runtime:
   guarantee enforce it with egress rules, as described in
   [Network posture](/on-prem#network-posture).
 
-In short: xhr.dev, the company, has no visibility into your traffic, your
+In short: xhrdev, the company, has no visibility into your traffic, your
 target sites, your proxies, or the data your bots handle once the container
 is deployed.
 
@@ -47,7 +47,7 @@ The solver logic ships protected so the image can't be reused or inspected
 without a valid licence. Two properties matter for your threat model:
 
 - **Verification is a local signature check**, not a network call. Nothing
-  about licensing requires the container to reach xhr.dev — see
+  about licensing requires the container to reach xhrdev — see
   [Licence verification is offline](#nothing-is-sent-to-xhr-dev)
   above.
 - **It fails closed.** A missing, expired, or tampered licence or payload

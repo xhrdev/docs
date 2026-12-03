@@ -1,6 +1,6 @@
 # Via Claude
 
-Most xhr.dev integrations are the same shape: an existing scraper or connector
+Most xhrdev integrations are the same shape: an existing scraper or connector
 already exists, it works everywhere except the one target sitting behind Akamai
 or DataDome, and someone has to wire the solver in. That's a well-specified
 job, and a coding agent does it well **if you give it the right context up
@@ -34,7 +34,7 @@ I want you to add an integration and tools for CA EDD (California Employment
 Development Department). We're adding a few tools under this connection.
 
 CA EDD sits behind Akamai bot defence, which blocks our Playwright login. We
-have a vendor with an Akamai solver called xhr.dev.
+have a vendor with an Akamai solver called xhrdev.
 
 Read these before writing any code:
   - https://docs.xhrdev.com/llms-full.txt  (all of the docs in one fetch; if you
@@ -52,7 +52,7 @@ account, and no API key. It's reachable at ws://$host:3000/akamai/session.
 (If you see `x-api-key` in their examples, that's for their hosted trial box,
 not for a self-hosted container. Don't build auth around it.)
 
-Then: add a CA EDD connection that uses the xhr.dev solver to get past Akamai,
+Then: add a CA EDD connection that uses the xhrdev solver to get past Akamai,
 and the tools underneath it. Follow the existing connection/tool patterns in
 this repo rather than inventing a new one.
 
@@ -104,19 +104,19 @@ name: xhrdev
 description: >-
   Use when work touches Akamai Bot Manager or DataDome bot defence — a target
   returns 403 with `var dd={…}`, an `_abck` cookie stays at `~-1~`, a
-  Playwright login is blocked by a challenge, or someone mentions xhr.dev,
+  Playwright login is blocked by a challenge, or someone mentions xhrdev,
   a challenge solver, or a clearance cookie.
 ---
 
-# Integrating xhr.dev
+# Integrating xhrdev
 
-xhr.dev is a self-hosted anti-bot challenge solver. It runs as a Docker
+xhrdev is a self-hosted anti-bot challenge solver. It runs as a Docker
 container **inside our own infrastructure** — there is no SaaS endpoint, no
 account, and no API key. It is licence-gated at startup, not per-request, so
 there is no auth to build. Requests go to our own host, typically
 `http://$host:3000`.
 
-Do not add an API-key mechanism. The `x-api-key` in xhr.dev's examples repo
+Do not add an API-key mechanism. The `x-api-key` in xhrdev's examples repo
 is for their hosted trial box, which sits behind a reverse proxy; a
 self-hosted container ignores the header.
 

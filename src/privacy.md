@@ -1,14 +1,14 @@
-# Privacy Policy for xhr.dev
+# Privacy Policy for xhrdev
 
 **Last updated: 2026-10-18**
 
-> **This page describes our on-prem product.** xhr.dev is licensed software
+> **This page describes our on-prem product.** xhrdev is licensed software
 > that you deploy inside your own infrastructure. We do not operate a hosted
 > service that processes your traffic, and this notice reflects that — it
 > covers only the limited business data we collect to sell and support the
 > software.
 
-This privacy notice for xhr.dev ("we," "us," or "our") describes how and why
+This privacy notice for xhrdev ("we," "us," or "our") describes how and why
 we collect, store, use, and/or process information when you:
 
 - Visit our website at [https://xhrdev.com/](https://xhrdev.com/) or
@@ -117,7 +117,7 @@ correspondence is kept for as long as it is useful to support you.
 
 ## 7. Our Websites
 
-Our websites (`xhr.dev` and `docs.xhrdev.com`) are static, set no cookies, and
+Our websites (`xhrdev.com` and `docs.xhrdev.com`) are static, set no cookies, and
 use no analytics, advertising or tracking scripts; fonts are self-hosted.
 Our hosting providers (see [Subprocessors](/subprocessors)) see ordinary web
 server data such as your IP address. If you use our call-booking link, the

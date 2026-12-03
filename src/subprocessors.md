@@ -1,8 +1,8 @@
-# Sub-processors of xhr.dev
+# Sub-processors of xhrdev
 
 **Updated: 2026-11-25**
 
-xhr.dev's product is on-prem software: it runs inside your infrastructure,
+xhrdev's product is on-prem software: it runs inside your infrastructure,
 and your application traffic and end-user data never pass through any
 system XHR Software Inc. operates. As a result, the list of vendors that
 touch **licensed production use** is limited to the ones that support our
@@ -73,7 +73,7 @@ by a licensed on-prem deployment.
   writes.
 
 - **Better Stack**
-  Uptime monitoring and the public status page (`status.xhr.dev`). Its
+  Uptime monitoring and the public status page (`status.xhrdev.com`). Its
   monitors call our health and synthetic-check endpoints, which solve
   against our own test targets; it receives no customer or evaluation data.
   The synthetic checks run on AWS Lambda in `us-east-1`.

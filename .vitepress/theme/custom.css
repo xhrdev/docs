@@ -1,7 +1,7 @@
 /**
  * docs.xhrdev.com theme
  *
- * The tokens below are the ones xhr.dev's marketing site ships in
+ * The tokens below are the ones xhrdev's marketing site ships in
  * `src/app/globals.css` (see the design-sync bundle in `@xhrdev/app`). They
  * are declared once here and then mapped onto VitePress's own variables, so
  * the two sites stay in step: change a value in one place, not thirty.
@@ -131,7 +131,7 @@ body {
 
 /* --- nav -------------------------------------------------------------- */
 
-/* xhr.dev's nav is frosted glass over the page, not an opaque bar.
+/* xhrdev's nav is frosted glass over the page, not an opaque bar.
    VitePress paints the bar from `--vp-nav-bg-color` in several
    scoped-selector variants, so make the *colour* translucent rather than
    chasing the selectors, and blur whatever ends up carrying it. */
@@ -279,7 +279,7 @@ html:not(.dark) .vp-code span {
 
 /* --- home hero -------------------------------------------------------- */
 
-/* The blurred blob field behind xhr.dev's shell. Decorative, cheap, and it
+/* The blurred blob field behind xhrdev's shell. Decorative, cheap, and it
    is the first thing anyone recognises about the site. */
 .VPHome {
   isolation: isolate;

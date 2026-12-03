@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/xhrdev/media/refs/heads/master/logos/logo-wordmark.png" alt="sdk" style="width: 100%" />
 
-TypeScript types for the xhr.dev on-prem API.
+TypeScript types for the xhrdev on-prem API.
 
 [docs](https://docs.xhrdev.com/)
 

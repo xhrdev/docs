@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 /**
- * OpenAPI 3.0.3 specification for xhr.dev API
+ * OpenAPI 3.0.3 specification for xhrdev API
  * This file imports the OpenAPI specification directly from the YAML file.
  *
  * @example

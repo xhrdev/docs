@@ -1,8 +1,8 @@
 # Getting Started
 
-xhr.dev is an **on-prem anti-bot challenge solver**. You run it as a Docker
+xhrdev is an **on-prem anti-bot challenge solver**. You run it as a Docker
 container inside your own infrastructure — your traffic, proxies, and target
-sites never touch xhr.dev's servers. We ship you a container image and a
+sites never touch xhrdev's servers. We ship you a container image and a
 signed licence file; everything else runs on your hardware.
 
 It currently solves challenges from:
@@ -44,7 +44,7 @@ to get both issued.
 
 ```bash
 mkdir -p licence
-# place licence.json and licence.sig from xhr.dev into ./licence
+# place licence.json and licence.sig from xhrdev into ./licence
 
 # the image is private to your org — accept the GitHub invite first
 echo "$GITHUB_TOKEN" | docker login ghcr.io -u <your-github-username> --password-stdin

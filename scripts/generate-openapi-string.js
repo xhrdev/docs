@@ -20,7 +20,7 @@ const escapedContent = openapiContent
 
 // Generate the TypeScript file content
 const tsContent = `/**
- * OpenAPI 3.0.3 specification for xhr.dev API
+ * OpenAPI 3.0.3 specification for xhrdev API
  * This file contains the OpenAPI specification as a string literal.
  * Generated automatically from sdk/openapi.yml during build.
  *

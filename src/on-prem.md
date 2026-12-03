@@ -1,8 +1,8 @@
 # On-prem
 
-xhr.dev is **on-prem only**. You run the solver as a container on your own
+xhrdev is **on-prem only**. You run the solver as a container on your own
 infrastructure, and it talks directly to the target sites and proxies you
-configure — never through infrastructure xhr.dev operates. Your traffic,
+configure — never through infrastructure xhrdev operates. Your traffic,
 cookies, and target-site data stay inside your network.
 
 There was once a hosted proxy. There isn't now, and the only solver we run is
@@ -95,7 +95,7 @@ Lock the box down. The container needs:
 | inbound | port `3000`, from your scrapers only | the API |
 | outbound | your proxy | fetching the Akamai sensor script from the target |
 
-Nothing else — no DNS to xhr.dev, no registry access at runtime, no NTP
+Nothing else — no DNS to xhrdev, no registry access at runtime, no NTP
 dependency unless you've opted into
 [time-source hardening](/deployment#hardening-licence-expiry-checks-on-ecs).
 Egress restricted to your proxy pool is a supported, tested configuration.

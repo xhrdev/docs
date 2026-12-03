@@ -2,18 +2,18 @@
 
 ## General
 
-### 1. What is xhr.dev?
+### 1. What is xhrdev?
 
-xhr.dev is an on-prem anti-bot challenge solver. It ships as a Docker
+xhrdev is an on-prem anti-bot challenge solver. It ships as a Docker
 container you run inside your own infrastructure, and it solves Akamai Bot
 Manager and DataDome challenges via a local HTTP/WebSocket API.
 
 ### 2. Is there a hosted / cloud version?
 
-No — xhr.dev is on-prem only. You run the container yourself; nothing
-proxies through xhr.dev's infrastructure. See [Deployment](/deployment).
+No — xhrdev is on-prem only. You run the container yourself; nothing
+proxies through xhrdev's infrastructure. See [Deployment](/deployment).
 
-### 3. What does xhr.dev solve today?
+### 3. What does xhrdev solve today?
 
 - **Akamai Bot Manager** — `_abck` / `bm-sz` sensor challenges, SBSD and the pixel collector
 - **DataDome** — captcha and interstitial challenges
@@ -43,7 +43,7 @@ a prompt and a skill you can install.
 ### 5. How is it licensed?
 
 Per-customer, via a signed licence file (`licence.json` + `licence.sig`)
-that the container verifies locally at startup — no phone-home to xhr.dev.
+that the container verifies locally at startup — no phone-home to xhrdev.
 [Contact us](mailto:hello@xhrdev.com) to get one issued. See
 [Deployment](/deployment) for how licence delivery and renewal work.
 
@@ -55,10 +55,10 @@ Contact us — pricing depends on scale and which providers/features you need.
 
 Docker, on either ARM64 or x86-64. No GPU or special hardware required.
 
-### 8. Does xhr.dev see my traffic, proxies, or target data?
+### 8. Does xhrdev see my traffic, proxies, or target data?
 
 No. The container runs entirely on your infrastructure. It never calls
-xhr.dev at runtime — the licence check is a local signature
+xhrdev at runtime — the licence check is a local signature
 verification, not a network request. See [Security](/security).
 
 ### 9. Can I customize its behavior?
@@ -76,7 +76,7 @@ current API doesn't expose.
 
 ### 11. How often is the image updated?
 
-xhr.dev ships updated images as challenge scripts change upstream. Because
+xhrdev ships updated images as challenge scripts change upstream. Because
 the licence is decoupled from the image, you can usually pull a new image
 tag without any licence changes; if a licence renewal is due separately,
 renewal files are issued ahead of the expiry window.
@@ -84,7 +84,7 @@ renewal files are issued ahead of the expiry window.
 ### 12. Am I responsible for keeping it up to date?
 
 Yes for self-hosted deployments — you control when you pull a new image tag.
-xhr.dev publishes updated images as anti-bot vendors change their
+xhrdev publishes updated images as anti-bot vendors change their
 challenges; release notes flag when a change means you should update sooner
 rather than later.
 
@@ -114,7 +114,7 @@ make HTTP requests.
 ### 17. What kind of monitoring or logging does the container produce?
 
 It logs locally (stdout/your log driver of choice) — nothing is sent to
-xhr.dev. See [Security](/security) for details on what's logged.
+xhrdev. See [Security](/security) for details on what's logged.
 
 ### 18. Is there authentication on the API?
 

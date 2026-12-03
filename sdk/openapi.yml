@@ -1,9 +1,9 @@
 openapi: 3.0.3
 info:
-  title: xhr.dev on-prem API
+  title: xhrdev on-prem API
   version: 2.0.0
   description: |
-    xhr.dev solves Akamai Bot Manager and DataDome challenges. This spec
+    xhrdev solves Akamai Bot Manager and DataDome challenges. This spec
     describes the HTTP API exposed by the on-prem Docker container you run
     inside your own infrastructure — there is no hosted/cloud server.
 
@@ -26,7 +26,7 @@ info:
     So `ApiKeyAuth` below is **optional**: send it against the trial server,
     omit it against your own container.
   contact:
-    name: xhr.dev support
+    name: xhrdev support
     email: hello@xhrdev.com
 
 servers:
@@ -51,7 +51,7 @@ servers:
       host:
         default: your-host-or-ip
         description: >-
-          The host, IP, or subdomain where you run the xhr.dev container (or
+          The host, IP, or subdomain where you run the xhrdev container (or
           your reverse proxy in front of it).
       port:
         default: "3000"
