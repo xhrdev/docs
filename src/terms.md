@@ -181,5 +181,4 @@ are support and confidentiality terms, and any export or compliance terms.
 
 ## 14. Contact
 
-[hello@xhrdev.com](mailto:hello@xhrdev.com) — or
-[book a call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2uDlsqLG_VZLl3s3ri_-YIXD3xXi5WzY21o0dFuk6Gq4HhcXwJBxUz-1K6kMGxTEf4oIPny-nV).
+[hello@xhrdev.com](mailto:hello@xhrdev.com).

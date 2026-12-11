@@ -110,21 +110,14 @@ export default defineConfig({
     // Mirrors the marketing site's footer, minus the links already in the nav.
     footer: {
       copyright:
-        '© 2026 XHR Software Inc. · <a href="https://xhrdev.com/">xhrdev</a> · <a href="https://status.xhrdev.com/">status</a> · <a href="mailto:hello@xhrdev.com">hello@xhrdev.com</a>',
+        '© XHR Software Inc. · <a href="https://xhrdev.com/">xhrdev</a> · <a href="https://status.xhrdev.com/">status</a> · <a href="mailto:hello@xhrdev.com">hello@xhrdev.com</a>',
       message:
         'Self-hosted anti-bot solvers. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>',
     },
     // byte-identical to the copy in xhrdev/starter-kit this used to hotlink
     logo: '/logo.svg',
 
-    nav: [
-      { link: 'https://xhrdev.com/', text: 'xhrdev' },
-      { link: 'mailto:hello@xhrdev.com', text: 'Request a Licence' },
-      {
-        link: 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2uDlsqLG_VZLl3s3ri_-YIXD3xXi5WzY21o0dFuk6Gq4HhcXwJBxUz-1K6kMGxTEf4oIPny-nV',
-        text: 'Book a Call',
-      },
-    ],
+    nav: [{ link: 'https://xhrdev.com/', text: 'xhrdev' }],
 
     search: {
       provider: 'local',

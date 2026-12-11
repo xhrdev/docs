@@ -27,8 +27,7 @@ is missing, expired, or tampered with, the container exits immediately with
 nears expiry, xhrdev sends updated `licence.json` / `licence.sig` files —
 no image rebuild or redeploy of anything but those two files is needed.
 
-Don't have a licence yet? [Contact us](mailto:hello@xhrdev.com) or
-[book a call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2uDlsqLG_VZLl3s3ri_-YIXD3xXi5WzY21o0dFuk6Gq4HhcXwJBxUz-1K6kMGxTEf4oIPny-nV).
+Don't have a licence yet? [Contact us](mailto:hello@xhrdev.com).
 
 ## Pulling the image
 

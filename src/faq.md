@@ -69,10 +69,9 @@ current API doesn't expose.
 
 ### 10. How do I get support?
 
-[Book a call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2uDlsqLG_VZLl3s3ri_-YIXD3xXi5WzY21o0dFuk6Gq4HhcXwJBxUz-1K6kMGxTEf4oIPny-nV),
 [email us](mailto:hello@xhrdev.com), or find us on
 [GitHub](https://github.com/xhrdev) and
-[LinkedIn](https://www.linkedin.com/company/xhrdev/).
+[LinkedIn](https://linkedin.com/company/xhrdev).
 
 ### 11. How often is the image updated?
 

@@ -120,8 +120,7 @@ correspondence is kept for as long as it is useful to support you.
 Our websites (`xhrdev.com` and `docs.xhrdev.com`) are static, set no cookies, and
 use no analytics, advertising or tracking scripts; fonts are self-hosted.
 Our hosting providers (see [Subprocessors](/subprocessors)) see ordinary web
-server data such as your IP address. If you use our call-booking link, the
-booking is handled by Google Calendar.
+server data such as your IP address.
 
 ## 8. How We Keep Information Safe
 
