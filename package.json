@@ -58,7 +58,7 @@
     ]
   },
   "overrides": {
-    "minimatch@^10": "11.0.8",
+    "minimatch@^10": "11.0.10",
     "vite": "^6.4.4",
     "@redocly/openapi-core": {
       "minimatch": "^5.1.8"
